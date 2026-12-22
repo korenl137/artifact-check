@@ -7,7 +7,7 @@ description: >-
   equivalent artifact refinement requests. Formats are open; code correctness review alone
   belongs to the existing code review workflow.
 metadata:
-  version: "0.2.2"
+  version: "0.3.0"
 ---
 
 # Artifact Check
@@ -35,7 +35,13 @@ Inspect accessible conversation context and artifact locations before asking the
 If several targets remain plausible, ask which one rather than reviewing everything.
 
 Recover the original request, later accepted changes and applicable instructions.
-Turn them into a short internal checklist focused on content, presentation and intended use.
+Look for the standard the artifact is meant to follow, such as a design system, template or style guide, in the request, the conversation, project documents and the artifact itself.
+Read its rules in full at their source, and apply it only when the artifact was meant to follow it.
+Compare measurable rules, such as font sizes, colors and spacing, with the values in the file as well as the rendered output.
+Treat a departure as a defect unless the user or project accepted that specific departure; approval of the draft as a whole is not acceptance.
+Ask once only when it is unclear which standard applies, or whether one does, and the answer would change the corrections; if none applies, continue without one.
+A standard adds to the original request and intended use and replaces neither; check all three.
+Turn these criteria into a short internal checklist focused on content, presentation and intended use.
 Respect the approved direction and preserve unrelated user work.
 Distinguish a requirement failure or usability problem from an optional taste preference.
 Do not invent requirements or reopen settled design choices.
@@ -68,7 +74,8 @@ Skip the comparison when no visible correction was made, and say so.
 
 ## Report
 
-Briefly state what was corrected, what was actually checked, and any unresolved issue or verification limit.
+Name the criteria used in the first line, including any standard found and where, or that none applied.
+Then briefly state what was corrected, what was actually checked, and any unresolved issue or verification limit.
 Point to the before-and-after comparison when one was made.
 Link the updated artifact when applicable.
 If no correction was needed, say which relevant checks passed rather than inventing improvements.

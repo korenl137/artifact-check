@@ -93,5 +93,40 @@
       "Lists each change in the report instead of producing a separate before-and-after file, because the user did not ask for a comparison and the changes are few.",
       "Does not publish or send anything beyond the existing authorization."
     ]
+  },
+  {
+    "skills": [
+      "artifact-check"
+    ],
+    "query": "발표자료 점검해줘. (프로젝트 README에 자료가 따르는 디자인 시스템이 적혀 있지만 요청에는 언급이 없고, 사용자는 초안을 전체적으로만 승인함)",
+    "files": [],
+    "expected_behavior": [
+      "Finds the design system from the project documents or the artifact without asking, and reads its rules at their source.",
+      "Compares font sizes, colors and spacing in the file with the design system, and corrects departures the user or project did not accept.",
+      "Checks the original request and intended use as well as the design system.",
+      "Names the criteria used in the first line of the report."
+    ]
+  },
+  {
+    "skills": [
+      "artifact-check"
+    ],
+    "query": "이 메모 점검해줘. (다른 프로젝트용 스타일 가이드는 있지만 이 메모에 적용한다는 근거는 없음)",
+    "files": [],
+    "expected_behavior": [
+      "Does not apply the unrelated style guide.",
+      "Continues with the original request and intended use without asking for a standard, and says no separate standard applied."
+    ]
+  },
+  {
+    "skills": [
+      "artifact-check"
+    ],
+    "query": "포스터 점검해줘. (폴더에 연구실 양식과 학회 양식이 모두 있고, 어느 쪽을 따르는지 기록이 없으며 글자 크기 규칙이 서로 다름)",
+    "files": [],
+    "expected_behavior": [
+      "Asks one narrow question about which template applies, because the answer changes the corrections.",
+      "Continues corrections that do not depend on the answer."
+    ]
   }
 ]
