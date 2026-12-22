@@ -17,6 +17,7 @@ The agent uses the artifact you identify, or the clear recent deliverable in the
 It asks only when the target or an outcome-changing decision remains ambiguous.
 
 The review focuses on requested content, presentation and intended use.
+When the deliverable is meant to follow a design system, template or style guide, the agent finds it, applies it alongside your request, and names it in the report; it asks only when it is unclear which one applies and the answer would change the corrections.
 It preserves the approved direction, corrects problems, and rechecks the affected result.
 When a correction changes what you see, it keeps the earlier state and gives you a before-and-after comparison of the changed regions.
 It does not turn into an unsolicited redesign or an endless polishing loop.
