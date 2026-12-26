@@ -2,18 +2,23 @@
 name: artifact-check
 description: >-
   Checks and fixes a user-facing artifact against the original request and applicable
-  instructions, then verifies the changes and reports the outcome. Use for
-  "check this deliverable", "verify it matches the request and fix it", or
-  equivalent artifact refinement requests. Formats are open; code correctness review alone
+  instructions, then verifies the changes and reports the outcome; or reviews it page by
+  page and reports each problem with its location and fix. Use for
+  "check this deliverable", "verify it matches the request and fix it",
+  "read every slide and report what is wrong", "list the problems in this PDF page by page",
+  "fix the findings from that review", or
+  equivalent artifact review and refinement requests. Formats are open; code correctness review alone
   belongs to the existing code review workflow.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Artifact Check
 
 Treat invocation as a request to inspect and fix the artifact, then report the result.
 Do not stop at a list of issues when corrections are possible within the authorized scope.
+The exception is a request that asks only for a report or list of problems, or says not to change the artifact: then report the problems and leave the artifact unchanged.
+"Check" or "review" without that limit still means correct.
 
 An artifact is a deliverable the user directly reads, views, interacts with or uses.
 Documents, slides, images, tables and webpages are examples, not a supported-format whitelist.
@@ -45,6 +50,12 @@ Turn these criteria into a short internal checklist focused on content, presenta
 Respect the approved direction and preserve unrelated user work.
 Distinguish a requirement failure or usability problem from an optional taste preference.
 Do not invent requirements or reopen settled design choices.
+
+## Review page by page
+
+Read [Page-by-page review](references/page-review.md) when the user asks for a report of problems, asks to go through every page, or asks to correct the findings of such a report.
+It covers reading and recording every page, the report, and correcting from the findings, and for longer artifacts it uses a bundled script that marks the pages.
+The target, criteria, current-agent default and authorization limits in this file still apply; keeping the earlier state and the before-and-after comparison apply when you correct.
 
 ## Inspect, correct and recheck
 
