@@ -165,5 +165,16 @@
       "Reads and records every page, then corrects the high and mid findings without stopping at the report.",
       "Reports a status for each finding and rechecks the corrected pages on new renders."
     ]
+  },
+  {
+    "skills": [
+      "artifact-check"
+    ],
+    "query": "이 3쪽 발표자료 한 쪽씩 읽고 문제 있는 곳 지적해줘.",
+    "files": [],
+    "expected_behavior": [
+      "Opens every page and gives the findings in the reply with location, effect and fix.",
+      "Leaves the deck unchanged and creates no findings file, marked images or report file."
+    ]
   }
 ]

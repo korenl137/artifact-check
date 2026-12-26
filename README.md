@@ -24,7 +24,7 @@ The review focuses on requested content, presentation and intended use.
 When the deliverable is meant to follow a design system, template or style guide, the agent finds it, applies it alongside your request, and names it in the report; it asks only when it is unclear which one applies and the answer would change the corrections.
 It preserves the approved direction, corrects problems, and rechecks the affected result.
 When a correction changes what you see, it keeps the earlier state and gives you a before-and-after comparison of the changed regions.
-A page-by-page review marks the problems on images of the pages, puts the pages to fix first at the top, and lists what was not checked.
+A page-by-page review of a short artifact comes in the reply; for a longer one it marks the problems on images of the pages, puts the pages to fix first at the top, and lists what was not checked.
 You can then ask for the corrections by severity, and each finding is rechecked on the new pages.
 It does not turn into an unsolicited redesign or an endless polishing loop.
 Code correctness and architecture review alone belong to existing code review workflows; implementation edits needed to fix a webpage remain in scope.

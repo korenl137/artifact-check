@@ -54,7 +54,7 @@ Do not invent requirements or reopen settled design choices.
 ## Review page by page
 
 Read [Page-by-page review](references/page-review.md) when the user asks for a report of problems, asks to go through every page, or asks to correct the findings of such a report.
-It covers reading and recording every page, the report, and correcting from the findings, and it uses a bundled script that marks the pages.
+It covers reading and recording every page, the report, and correcting from the findings, and for longer artifacts it uses a bundled script that marks the pages.
 The target, criteria, current-agent default and authorization limits in this file still apply; keeping the earlier state and the before-and-after comparison apply when you correct.
 
 ## Inspect, correct and recheck
